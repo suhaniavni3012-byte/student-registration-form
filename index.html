@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">Skill Form</h2>    
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Student Registration Form</h1>
+        <p>Please fill out this registration form carefully.</p>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome Students!</h2>
+        <p>
+            Register today and begin your learning journey with us.
+        </p>
+    </section>
+    
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter email"><br><br>
+
+        <label for="number">Phone:</label>
+        <input type="tel" id="number" name="phone" placeholder="Enter your number"><br><br>
+
+        <input type="radio" id="male" name="gender">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender">
+        <label for="other">Other</label> <br><br>
+
+        <label for="course">Select your course:</label>
+        <select id="course" name="course">
+            <option selected disabled>Select Course</option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="BBA">BBA</option>
+            <option value="MBA">MBA</option>
+        </select><br><br>
+
+        <label for="address">Address:</label>
+        <textarea id="address" rows="5" cols="35" name="address" placeholder="Enter your address"></textarea><br><br>
+
+        <label for="photo">Upload your photo:</label>
+        <input type="file" id="photo" name="photo"><br><br>
+
+        <input type="checkbox" id="terms" name="terms">
+        <label for="terms">I agree to the Terms & Conditions</label><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <footer>
+        <p>© 2026 Student Registration Form | Designed by Suhani Sona</p>
+    </footer>
+
+</body>
+</html>
